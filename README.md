@@ -13,7 +13,6 @@ Skills:
     ⚙️ Frameworks       : Node.js, React, React Native, Flask/FastAPI, Next.js, Vite, Tailwind CSS
     ☁️ Cloud & DevOps   : Linux, Docker, Git, GitHub Actions, Supabase, Vercel, AWS (IAM, ECS, ECR, S3), Redis
     🛠️ Tools            : Framer, Zapier, VMWare, Cloudflare, Windows Server, Excel/Word, Photoshop/AfterEffects, Figma
-    📦 Others           : Unity, Godot, Defold, Stripe, Google AI Studio, Clip Studio Paint, Canva, Lark, Cantonese, Mandarin, Japanese 
 ```
  <span>
 	<img height="175em" src="https://github-readme-stats-nine-gamma-57.vercel.app/api?username=ilmn25&count_private=true&show_icons=true&theme=transparent&hide_border=true" />
