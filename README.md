@@ -1,8 +1,8 @@
 
 
 ```
-Computer Science student at The Hong Kong Polytechnic University with experience working with clients in Full-Stack Development,
-Cloud Infrastructure, AI-powered Systems and Automation. Trilingual in English, Cantonese, and Mandarin.
+Computer Science student at The Hong Kong Polytechnic University with experience working with clients in Full-Stack
+Development, Cloud Infrastructure, AI-powered Systems and Automation. Trilingual in English, Cantonese, and Mandarin.
 
 BSc (Hons) in Computer Science + Minor in Japanese                                     Sep 2023 – Jul 2027
     The Hong Kong Polytechnic University  
